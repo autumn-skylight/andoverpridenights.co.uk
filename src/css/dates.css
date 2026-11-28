@@ -377,9 +377,10 @@
   font-size: 14px;
 }
 .nav-link {
-  color: var(--ink);
   text-decoration: none;
-  font-weight: 400;
+  color: var(--ink);
+  font-weight: bold;
+  font-size: 1.25em;
 }
 
 .nav-link.active,
