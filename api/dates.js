@@ -364,6 +364,12 @@ async function renderPage({
   <title>Dates | Andover's Pride Nights</title>
   <link rel="stylesheet" href="/src/css/styles.css">
   <link rel="icon" href="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-new-logo.ico" type="image/png">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Playwrite+FR+Moderne:wght@100..400&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
   <style>
     .dates-list { padding-left: 1.4rem; }
     .dates-list li { margin: 0.9rem 0; color: var(--muted); }
