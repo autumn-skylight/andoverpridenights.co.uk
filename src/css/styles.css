@@ -203,8 +203,7 @@ body {
   transform: scaleX(1);
 }
 
-.site-nav a:not(.nav-cta):hover,
-.footer-links a:hover {
+.site-nav a:not(.nav-cta):hover {
   text-decoration: underline;
   text-underline-offset: 4px;
   color: var(--link);
@@ -719,7 +718,6 @@ p {
   padding: 28px;
   color: var(--paper-light);
   background: transparent;
-  text-align: left;
 }
 
 .form-field {
@@ -750,7 +748,7 @@ p {
   width: 100%;
   min-height: 46px;
   padding: 11px 12px;
-  border: 1px solid #c9c3b7;
+  border: none;
   border-radius: 2px;
   background: #ffffff;
   color: var(--ink);
@@ -761,13 +759,13 @@ p {
 
 .form-field textarea {
   min-height: 130px;
-  resize: vertical;
+  resize: none;
 }
 
 .form-field input:focus-visible,
 .form-field select:focus-visible,
 .form-field textarea:focus-visible {
-  outline: 3px solid #211f1b;
+  border: 3px solid var(--pink);
 }
 
 .button-light {
@@ -877,11 +875,15 @@ footer {
 
 .footer-links {
   display: flex;
+  font-family: var(--poppins);
   justify-content: flex-end;
   gap: 20px;
 }
-.footer-links:hover {
-  color: var(--plum);
+.footer-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--link);
+  font-weight: bold;
 }
 
 .footer-age {
