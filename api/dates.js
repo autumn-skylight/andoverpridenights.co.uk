@@ -390,7 +390,7 @@ async function renderPage({
 <a class="nav-link" href="/index.html">home</a>
       <a class="nav-link" href="https://www.facebook.com/groups/1618357456269886/?ref=share">Facebook</a>
       <a class="nav-link" href="https://chat.whatsapp.com/DTv6O6o61bpIRokKMU7D2p">Whatsapp</a>
-      <a class="nav-link" active" href="https://andoverpridenights.co.uk/dates">Dates</a>
+      <a class="nav-link" href="https://andoverpridenights.co.uk/dates">Dates</a>
       <a class="nav-cta contact-btn" href="#contact"><span>Get in touch</span><svg xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
           <path
@@ -429,6 +429,15 @@ async function renderPage({
     }
     const navToggle = document.querySelector(".nav-toggle");
     const siteNavigation = document.querySelector("#site-navigation");
+    const currentPath = window.location.pathname;
+
+    document.querySelectorAll(".nav-link").forEach((link) => {
+      const linkPath = new URL(link.href).pathname;
+      if (linkPath === currentPath) {
+        link.classList.add("active");
+        link.setAttribute("aria-current", "page");
+      }
+    });
 
     if (navToggle && siteNavigation) {
       navToggle.addEventListener("click", () => {
@@ -542,12 +551,3 @@ module.exports = async (req, res) => {
   res.setHeader("Allow", "GET, POST");
   res.status(405).send("Method not allowed");
 };
-const currentPath = window.location.pathname;
-
-document.querySelectorAll(".nav-link").forEach((link) => {
-  const linkPath = new URL(link.href).pathname;
-  if (linkPath === currentPath) {
-    link.classList.add("active");
-    link.setAttribute("aria-current", "page");
-  }
-});
