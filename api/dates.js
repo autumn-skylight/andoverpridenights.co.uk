@@ -376,7 +376,7 @@ async function renderPage({
   
 </head>
 <body class="date-page">
-  <header class="date-header">
+  <header class="date-header site-header">
     <a class="wordmark" href="/" aria-label="Andover's Pride Nights home">
       <img class="wordmark-logo" src="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo.png" alt="Andover's Pride Nights">
     </a>
@@ -388,7 +388,7 @@ async function renderPage({
         <span></span>
       </span>
     </button>
-    <nav class="date-nav" id="site-navigation" aria-label="Main navigation">
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
 <a class="nav-link" href="/index.html">Home</a>
       <a class="nav-link" href="https://www.facebook.com/groups/1618357456269886/?ref=share">Facebook</a>
       <a class="nav-link" href="https://chat.whatsapp.com/DTv6O6o61bpIRokKMU7D2p">Whatsapp</a>
@@ -416,6 +416,7 @@ async function renderPage({
     </nav>
     <span class="footer-age">18+</span>
   </footer>
+  <script src="/src/js/navigation.js"></script>
   <script>
     const eventDialog = document.querySelector(".event-dialog");
     if (eventDialog) {
@@ -426,40 +427,6 @@ async function renderPage({
         } else if (event.key === "Tab") {
           event.preventDefault();
           document.querySelector(".event-dialog-close").focus();
-        }
-      });
-    }
-    const navToggle = document.querySelector(".nav-toggle");
-    const siteNavigation = document.querySelector("#site-navigation");
-    const currentPath = window.location.pathname;
-
-    document.querySelectorAll(".nav-link").forEach((link) => {
-      const linkPath = new URL(link.href).pathname;
-      if (linkPath === currentPath) {
-        link.classList.add("active");
-        link.setAttribute("aria-current", "page");
-      }
-    });
-
-    if (navToggle && siteNavigation) {
-      navToggle.addEventListener("click", () => {
-        const isOpen = navToggle.getAttribute("aria-expanded") === "true";
-        navToggle.setAttribute("aria-expanded", String(!isOpen));
-        siteNavigation.classList.toggle("is-open", !isOpen);
-      });
-
-      siteNavigation.addEventListener("click", (event) => {
-        if (event.target.closest("a")) {
-          navToggle.setAttribute("aria-expanded", "false");
-          siteNavigation.classList.remove("is-open");
-        }
-      });
-
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
-          navToggle.setAttribute("aria-expanded", "false");
-          siteNavigation.classList.remove("is-open");
-          navToggle.focus();
         }
       });
     }

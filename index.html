@@ -156,6 +156,14 @@
       </article>
     </section>
 
+    <section class="whatsapp-section" aria-labelledby="whatsapp-title">
+      <p class="eyebrow">Stay in the loop</p>
+      <h2 id="whatsapp-title">Join our WhatsApp<br><em>for updates.</em></h2>
+      <p>Get the latest news and reminders about upcoming Pride Nights in our WhatsApp group.</p>
+      <a class="button whatsapp-button" href="https://chat.whatsapp.com/DTv6O6o61bpIRokKMU7D2p"
+        target="_blank" rel="noopener noreferrer">Join our WhatsApp group</a>
+    </section>
+
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <p class="eyebrow">Your next good night out</p>
       <h2 id="contact-title">Curious? We'd love<br>to <em>hear from you.</em></h2>
@@ -213,23 +221,8 @@
     </nav>
     <span class="footer-age">18+</span>
   </footer>
+  <script src="/src/js/navigation.js"></script>
   <script>
-    const navToggle = document.querySelector('.nav-toggle');
-    const siteNavigation = document.querySelector('#site-navigation');
-
-    navToggle.addEventListener('click', () => {
-      const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
-      navToggle.setAttribute('aria-expanded', String(!isOpen));
-      siteNavigation.classList.toggle('is-open', !isOpen);
-    });
-
-    siteNavigation.addEventListener('click', (event) => {
-      if (event.target.closest('a')) {
-        navToggle.setAttribute('aria-expanded', 'false');
-        siteNavigation.classList.remove('is-open');
-      }
-    });
-
     const contactForm = document.querySelector('#contact-form');
     const contactSubject = document.querySelector('#contact-subject');
     const customSubjectField = document.querySelector('#custom-subject-field');
