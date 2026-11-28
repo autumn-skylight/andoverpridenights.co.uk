@@ -390,6 +390,7 @@
 .contact-btn {
   color: var(--ink);
   font-family: var(--serif);
+  font-weight: bold;
   text-decoration: none;
   font-size: 1.6em;
 }
