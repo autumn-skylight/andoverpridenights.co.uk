@@ -3,7 +3,7 @@
   --paper: #fbf8ef;
   --paper-light: #fffdf7;
   --ink: #211f1b;
-  --muted: #68635d;
+  --muted: #514b48;
   --blue: #9fc0d8;
   --orange: #c75e63;
   --pink: #efb1b8;
@@ -21,6 +21,33 @@
 }
 * {
   box-sizing: border-box;
+}
+
+:focus-visible {
+  outline: 3px solid var(--plum-hover);
+  outline-offset: 3px;
+}
+
+.contact-section :focus-visible {
+  outline-color: var(--pink);
+}
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 20;
+  padding: 10px 14px;
+  transform: translateY(-150%);
+  border-radius: 999px;
+  background: var(--plum);
+  color: var(--paper-light);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
 }
 
 html {
