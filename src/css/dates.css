@@ -397,7 +397,7 @@
 .nav-link.active,
 .nav-link[aria-current="page"] {
   font-weight: bold;
-  font-size: 1.5em;
+  font-size: 1.25em;
   color: var(--link);
   text-decoration: underline;
 }
