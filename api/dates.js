@@ -372,7 +372,7 @@ async function renderPage({
     rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
 </head>
 <body class="date-page">

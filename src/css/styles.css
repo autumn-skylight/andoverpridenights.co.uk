@@ -16,8 +16,8 @@
   --line: #ded8cb;
   --link: #65113f;
   font-family: "Shantell Sans", cursive;
-  font-family: "Gorditas", serif;
-  --gord: "Gorditas", serif;
+  font-family: "poppins", sans-serif;
+  --poppins: "poppins", sans-serif;
   --serif: "Shantell Sans", cursive;
   --sans: "Aptos", "Segoe UI", Arial, sans-serif;
 }
