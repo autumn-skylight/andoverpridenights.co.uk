@@ -840,11 +840,14 @@ footer {
 }
 
 .legal-page {
+  display: flex;
+  flex-direction: column;
   min-height: 100vh;
   background: rgba(255, 253, 247, 0.86);
 }
 
 .legal-main {
+  flex: 1 0 auto;
   width: min(100% - 150px);
   margin: 0 auto;
   padding: 72px 0 96px;
