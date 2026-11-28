@@ -283,7 +283,6 @@
   .event-overlay {
     padding: 16px;
   }
-
 }
 .password-form {
   display: grid;
@@ -469,5 +468,6 @@
 
   .date-footer {
     padding: 18px 0;
+    padding-bottom: 1em;
   }
 }
