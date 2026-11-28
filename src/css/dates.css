@@ -382,7 +382,9 @@
   font-weight: bold;
   font-size: 1.25em;
 }
-.nav-link:hover,
+.nav-link:hover {
+  color: var(--link);
+}
 .nav-link.active,
 .nav-link[aria-current="page"] {
   font-weight: bold;
