@@ -181,6 +181,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 8px;
+  line-height: 1;
   padding: 12px 17px;
   border: 1px solid var(--ink);
   border-radius: 999px;
