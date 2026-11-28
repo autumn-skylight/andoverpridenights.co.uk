@@ -385,6 +385,9 @@
 .nav-link:hover {
   color: var(--link);
 }
+.contact-btn {
+  color: var(--ink);
+}
 .nav-link.active,
 .nav-link[aria-current="page"] {
   font-weight: bold;
