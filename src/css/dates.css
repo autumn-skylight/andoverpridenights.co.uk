@@ -343,7 +343,7 @@
   align-items: center;
   justify-content: space-between;
   width: min(100% - 96px, 1280px);
-  height: 150px;
+  height: 120px;
   margin: 0 auto;
 }
 
