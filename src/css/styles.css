@@ -140,9 +140,32 @@ body {
   gap: clamp(12px, 2vw, 28px);
   padding: 7px 8px 7px 20px;
   border-radius: 999px;
-  font-size: 14px;
 }
-
+.nav-link {
+  font-family: var(--poppins);
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: bold;
+  font-size: 1em;
+}
+.nav-link:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+.contact-btn {
+  color: var(--ink);
+  font-family: var(--poppins);
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.15em;
+}
+.nav-link.active,
+.nav-link[aria-current="page"] {
+  font-weight: bold;
+  font-size: 1.25em;
+  color: var(--link);
+  text-decoration: underline;
+}
 .nav-toggle {
   display: none;
 }
@@ -152,7 +175,6 @@ body {
   text-decoration: none;
   color: var(--ink);
   font-weight: bold;
-  font-size: 1.25em;
 }
 
 .site-nav a:not(.nav-cta) {
@@ -878,7 +900,7 @@ footer {
   flex: 1 0 auto;
   width: min(100% - 150px);
   margin: 0 auto;
-  padding: 72px 0 96px;
+  padding: 20px 0 96px;
 }
 
 .legal-back {

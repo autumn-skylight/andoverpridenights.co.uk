@@ -389,7 +389,7 @@ async function renderPage({
       </span>
     </button>
     <nav class="date-nav" id="site-navigation" aria-label="Main navigation">
-<a class="nav-link" href="/index.html">home</a>
+<a class="nav-link" href="/index.html">Home</a>
       <a class="nav-link" href="https://www.facebook.com/groups/1618357456269886/?ref=share">Facebook</a>
       <a class="nav-link" href="https://chat.whatsapp.com/DTv6O6o61bpIRokKMU7D2p">Whatsapp</a>
       <a class="nav-link" href="https://andoverpridenights.co.uk/dates">Dates</a>
