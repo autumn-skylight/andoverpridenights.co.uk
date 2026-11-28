@@ -372,3 +372,55 @@
 .active {
   font-weight: bold;
 }
+.date-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: rgba(255, 253, 247, 0.86);
+}
+.date-main {
+  flex: 1 0 auto;
+  width: min(100% - 150px);
+  margin: 0 auto;
+  padding: 20px 0 96px;
+}
+.date-heading {
+  margin: 38px 0 12px;
+  font-family: var(--serif);
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: -0.04em;
+}
+.date-subheading {
+  font-size: 1.5em;
+  text-align: center;
+}
+.date-boarder {
+  padding: clamp(24px, 5vw, 54px);
+  border: 1px solid var(--line);
+  background: var(--paper-light);
+  border-radius: 16px 16px 16px 16px;
+  background: #fff;
+  box-shadow:
+    0px 0px 8px #eadcf0,
+    0px 0px 8px #eadcf0,
+    0px 0px 8px #eadcf0;
+}
+@media (max-width: 600px) {
+  .date-main {
+    width: calc(100% - 32px);
+    padding: 50px 0 65px;
+  }
+
+  .date-heading {
+    margin-top: 30px;
+  }
+  .date-subheading {
+    margin-top: 40px;
+    font-size: 2em;
+  }
+  .date-footer {
+    padding: 0 20px;
+  }
+}

@@ -373,7 +373,7 @@ async function renderPage({
   <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
   
 </head>
-<body class="legal-page">
+<body class="date-page">
   <header class="date-header">
     <a class="wordmark" href="/" aria-label="Andover's Pride Nights home">
       <img class="wordmark-logo" src="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo.png" alt="Andover's Pride Nights">
@@ -398,12 +398,12 @@ async function renderPage({
         </svg></a>
     </nav>
   </header>
-  <main class="legal-main${authenticated ? "" : " password-page-main"}">
-    <h1 class="legal-heading">Dates</h1>
-<p class="legal-subheading"> check out Upcoming dates & updates </p>
-    <section class="legal-copy${authenticated ? "" : " password-page-panel"}" aria-label="Upcoming dates/changes">${content}</section>
+  <main class="date-main${authenticated ? "" : " password-page-main"}">
+    <h1 class="date-heading">Dates</h1>
+<p class="date-subheading"> check out Upcoming dates & updates </p>
+    <section class="date-boarder${authenticated ? "" : " password-page-panel"}" aria-label="Upcoming dates/changes">${content}</section>
   </main>
-<footer class="site-footer legal-footer">
+<footer class="site-footer date-footer">
     <a class="footer-brand" href="../index.html"><img class="footer-logo"
         src="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo.png"
         alt="Andover's Pride Nights"></a>
