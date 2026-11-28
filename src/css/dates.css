@@ -377,7 +377,7 @@
 .nav-link.active,
 .nav-link[aria-current="page"] {
   font-weight: bold;
-  color: red;
+  color: var(--link);
 }
 .date-page {
   display: flex;
