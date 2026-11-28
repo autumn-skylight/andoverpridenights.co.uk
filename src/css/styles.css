@@ -191,6 +191,21 @@ body {
     border-color 160ms ease,
     color 160ms ease;
 }
+
+.nav-cta > span,
+.nav-cta > svg {
+  align-self: center;
+}
+
+.nav-cta > svg {
+  transform: translateY(1px);
+}
+
+.nav-cta > span {
+  display: inline-flex;
+  align-items: center;
+}
+
 .nav-cta:hover {
   background: var(--plum);
   color: var(--paper-light);
