@@ -148,6 +148,9 @@ body {
   color: var(--ink);
   font-weight: bold;
   font-size: 1em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .nav-link:hover {
   color: var(--link);
@@ -251,6 +254,17 @@ body {
   width: 16px;
   height: 16px;
   flex: 0 0 16px;
+  fill: currentColor;
+}
+
+.nav-svg {
+  display: block;
+  width: 2em;
+  margin: auto;
+  height: 2em;
+  flex: 20px 20px 20px;
+  align-items: center;
+  align-self: center;
   fill: currentColor;
 }
 
