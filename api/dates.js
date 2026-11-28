@@ -421,6 +421,11 @@ async function renderPage({
     .password-form input { min-height: 46px; padding: 11px 12px; border: 1px solid #c9c3b7; border-radius: 2em; font: inherit; }
     .password-form .button { width: max-content; border: 0; cursor: pointer; }
     .form-error { min-height: 1.5em; margin: 0; color: var(--plum); }
+    .password-page-main { display: flex; flex-direction: column; justify-content: center; }
+    .password-page-panel { width: min(100%, 620px); align-self: center; padding: clamp(28px, 5vw, 48px); border-color: #c9acd5; background: linear-gradient(140deg, #fff 20%, #fdf7fb 100%); text-align: center; }
+    .password-page-panel::before { display: block; width: 52px; height: 4px; margin: 0 auto 24px; border-radius: 999px; background: linear-gradient(90deg, var(--pink), var(--purple)); content: ""; }
+    .password-page-panel > p { max-width: 420px; margin-right: auto; margin-left: auto; color: var(--muted); line-height: 1.7; }
+    .password-page-panel .password-form { width: min(100%, 360px); margin: 24px auto 0; text-align: left; }
 .legal-subheading {
     font-size: 1.5em;
     text-align: center;
@@ -452,11 +457,11 @@ async function renderPage({
         </svg></a>
     </nav>
   </header>
-  <main class="legal-main">
+  <main class="legal-main${authenticated ? "" : " password-page-main"}">
     <a class="legal-back" href="/">← Back to home</a>
     <h1 class="legal-heading">Dates</h1>
 <p class="legal-subheading"> check out Upcoming dates & updates </p>
-    <section class="legal-copy" aria-label="Upcoming dates/changes">${content}</section>
+    <section class="legal-copy${authenticated ? "" : " password-page-panel"}" aria-label="Upcoming dates/changes">${content}</section>
   </main>
 <footer class="site-footer legal-footer">
     <a class="footer-brand" href="../index.html"><img class="footer-logo"
