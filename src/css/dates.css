@@ -284,6 +284,15 @@
     padding: 16px;
   }
 }
+@media (min-width: 601px) and (max-width: 870px) {
+  .calendar-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .calendar-weekday {
+    display: none;
+  }
+}
 .password-form {
   display: grid;
   gap: 12px;
