@@ -69,7 +69,7 @@ body {
   align-items: center;
   justify-content: space-between;
   width: min(100% - 96px, 1280px);
-  height: 100px;
+  height: 110px;
   margin: 0 auto;
 }
 
