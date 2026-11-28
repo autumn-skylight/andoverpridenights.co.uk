@@ -474,25 +474,6 @@ p {
   background: var(--pink);
 }
 
-.art-sparkle {
-  position: absolute;
-  z-index: 2;
-  color: var(--orange);
-}
-
-.sparkle-one {
-  top: 36px;
-  right: 3%;
-  font-size: 50px;
-}
-
-.sparkle-two {
-  bottom: 30px;
-  left: 7%;
-  color: var(--purple);
-  font-size: 40px;
-}
-
 .art-caption {
   position: absolute;
   right: -10px;
@@ -561,7 +542,7 @@ p {
 }
 
 .text-link {
-  color: var(--black);
+  color: var(--ink);
   font-size: 14px;
   font-weight: 700;
   text-decoration-thickness: 1px;
