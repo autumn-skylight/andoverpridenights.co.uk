@@ -377,7 +377,7 @@
   font-size: 14px;
 }
 .nav-link {
-  font-family: var(--serif);
+  font-family: var(--poppins);
   text-decoration: none;
   color: var(--ink);
   font-weight: bold;
