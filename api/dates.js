@@ -374,7 +374,7 @@ async function renderPage({
   
 </head>
 <body class="legal-page">
-  <header class="site-header">
+  <header class="date-header">
     <a class="wordmark" href="/" aria-label="Andover's Pride Nights home">
       <img class="wordmark-logo" src="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo.png" alt="Andover's Pride Nights">
     </a>

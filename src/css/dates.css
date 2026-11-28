@@ -335,3 +335,36 @@
   font-size: 1.5em;
   text-align: center;
 }
+
+.date-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100% - 96px, 1280px);
+  height: 150px;
+  margin: 0 auto;
+}
+
+.date-header::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background:
+    linear-gradient(
+      115deg,
+      rgba(239, 177, 184, 0.32),
+      rgba(169, 138, 193, 0.24)
+    ),
+    var(--paper-light);
+  content: "";
+}
+
+.legal-page .date-header::before {
+  border-bottom: 1px solid rgba(101, 17, 63, 0.18);
+}
