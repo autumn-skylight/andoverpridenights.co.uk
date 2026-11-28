@@ -387,10 +387,10 @@ async function renderPage({
       </span>
     </button>
     <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-<a href="/index.html">home</a>
-      <a class="nav-links"href="https://www.facebook.com/groups/1618357456269886/?ref=share">Facebook</a>
-      <a class="nav-links"href="https://chat.whatsapp.com/DTv6O6o61bpIRokKMU7D2p">Whatsapp</a>
-      <a class="nav-links active" href="https://andoverpridenights.co.uk/dates">Dates</a>
+<a class="nav-link" href="/index.html">home</a>
+      <a class"nav-link" href="https://www.facebook.com/groups/1618357456269886/?ref=share">Facebook</a>
+      <a class"nav-link" href="https://chat.whatsapp.com/DTv6O6o61bpIRokKMU7D2p">Whatsapp</a>
+      <a class="nav-link active" href="https://andoverpridenights.co.uk/dates">Dates</a>
       <a class="nav-cta" href="#contact"><span>Get in touch</span><svg xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
           <path
@@ -456,15 +456,7 @@ async function renderPage({
 </body>
 </html>`;
 }
-const currentPath = window.location.pathname;
 
-document.querySelectorAll(".nav-link").forEach((link) => {
-  const linkPath = new URL(link.href).pathname;
-  if (linkPath === currentPath) {
-    link.classList.add("active");
-    link.setAttribute("aria-current", "page");
-  }
-});
 function setSecurityHeaders(res) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("X-Content-Type-Options", "nosniff");
