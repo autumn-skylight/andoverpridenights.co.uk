@@ -377,6 +377,7 @@
   font-size: 14px;
 }
 .nav-link {
+  font-family: var(--serif);
   text-decoration: none;
   color: var(--ink);
   font-weight: bold;
@@ -388,6 +389,7 @@
 }
 .contact-btn {
   color: var(--ink);
+  font-family: var(--serif);
   text-decoration: none;
   font-size: 1.6em;
 }
