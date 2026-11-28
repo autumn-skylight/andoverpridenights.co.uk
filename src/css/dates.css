@@ -368,6 +368,14 @@
 .legal-page .date-header::before {
   border-bottom: 1px solid rgba(101, 17, 63, 0.18);
 }
+.date-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+  padding: 7px 8px 7px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+}
 .nav-link {
   color: var(--ink);
   text-decoration: none;
@@ -377,6 +385,7 @@
 .nav-link.active,
 .nav-link[aria-current="page"] {
   font-weight: bold;
+  font-size: 2em;
   color: var(--link);
 }
 .date-page {
