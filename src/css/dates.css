@@ -247,11 +247,11 @@
 }
 @media (max-width: 600px) {
   .calendar-grid {
-    grid-template-columns: repeat(7, minmax(64px, 1fr));
-    overflow-x: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .calendar-weekday {
+    display: none;
     min-height: 38px;
     padding: 10px 4px;
     font-size: 10px;
