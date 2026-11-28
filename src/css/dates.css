@@ -392,7 +392,7 @@
   font-family: var(--poppins);
   font-weight: bold;
   text-decoration: none;
-  font-size: 1.6em;
+  font-size: 1.45em;
 }
 .nav-link.active,
 .nav-link[aria-current="page"] {
