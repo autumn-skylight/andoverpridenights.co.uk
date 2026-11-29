@@ -394,7 +394,7 @@
   text-decoration: none;
   color: var(--ink);
   font-weight: bold;
-  font-size: 1.25em;
+  font-size: 1em;
 }
 .nav-link:hover {
   color: var(--link);
@@ -405,7 +405,7 @@
   font-family: var(--poppins);
   font-weight: bold;
   text-decoration: none;
-  font-size: 1.45em;
+  font-size: 1.25em;
 }
 .nav-link.active,
 .nav-link[aria-current="page"] {
