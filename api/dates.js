@@ -430,8 +430,8 @@ async function renderPage({
         alt="Andover's Pride Nights"></a>
     <p>A welcoming, inclusive space to connect in Andover.</p>
     <nav class="footer-links" aria-label="Legal">
-      <a href="terms.html">Terms &amp; conditions</a>
-      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="/terms/terms.html">Terms &amp; conditions</a>
+      <a href="/terms/privacy-policy.html">Privacy policy</a>
     </nav>
     <span class="footer-age">18+</span>
   </footer>
