@@ -1453,6 +1453,7 @@ footer {
 
   .legal-heading {
     margin-top: 30px;
+    font-family: var(--serif);
   }
   .legal-subheading {
     margin-top: 40px;
