@@ -949,14 +949,16 @@ footer {
 }
 
 .legal-back {
-  color: var(black);
+  color: var(--ink);
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
   font-weight: bold;
   font-size: 1.15em;
 }
-.legal-back:hover {
+.legal-back:hover,
+.legal-back:focus-visible,
+.legal-back:active {
   color: var(--link);
   font-size: 14px;
   font-weight: 700;
@@ -965,11 +967,13 @@ footer {
   font-size: 1.15em;
 }
 .table-oc {
-  color: var(black);
+  color: var(--ink);
   font-weight: bold;
   font-size: 1.1em;
 }
-.table-oc:hover {
+.table-oc:hover,
+.table-oc:focus-visible,
+.table-oc:active {
   color: var(--link);
 }
 .legal-heading {
