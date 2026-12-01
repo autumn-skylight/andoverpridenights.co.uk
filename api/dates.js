@@ -1,5 +1,3 @@
-const { createHash, createHmac, timingSafeEqual } = require("node:crypto");
-
 const SESSION_COOKIE = "dates_session";
 const SESSION_DURATION_SECONDS = 8 * 60 * 60;
 const DATES_URL =
@@ -7,20 +5,45 @@ const DATES_URL =
   "https://api.andoverpridenights.co.uk/dates.json";
 const EARLIEST_MONTH = { year: 2026, month: 12, key: "2026-12" };
 
-function signSession(expiresAt, secret) {
-  return createHmac("sha256", secret)
-    .update(`dates:${expiresAt}`)
-    .digest("base64url");
+async function signSession(expiresAt, secret) {
+  const key = await globalThis.crypto.subtle.importKey(
+    "raw",
+    new TextEncoder().encode(secret),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"],
+  );
+  const signature = await globalThis.crypto.subtle.sign(
+    "HMAC",
+    key,
+    new TextEncoder().encode(`dates:${expiresAt}`),
+  );
+  const binarySignature = String.fromCharCode(...new Uint8Array(signature));
+
+  return btoa(binarySignature)
+    .replace(/=/g, "")
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_");
 }
 
-function isEqual(left, right) {
-  const leftHash = createHash("sha256").update(left).digest();
-  const rightHash = createHash("sha256").update(right).digest();
+async function isEqual(left, right) {
+  const encoder = new TextEncoder();
+  const [leftHash, rightHash] = await Promise.all([
+    globalThis.crypto.subtle.digest("SHA-256", encoder.encode(left)),
+    globalThis.crypto.subtle.digest("SHA-256", encoder.encode(right)),
+  ]);
+  const leftBytes = new Uint8Array(leftHash);
+  const rightBytes = new Uint8Array(rightHash);
+  let difference = 0;
 
-  return timingSafeEqual(leftHash, rightHash);
+  for (let index = 0; index < leftBytes.length; index += 1) {
+    difference |= leftBytes[index] ^ rightBytes[index];
+  }
+
+  return difference === 0;
 }
 
-function hasValidSession(req, secret) {
+async function hasValidSession(req, secret) {
   const cookies = (req.headers.cookie || "").split(";");
   const sessionCookie = cookies
     .map((cookie) => cookie.trim())
@@ -41,7 +64,7 @@ function hasValidSession(req, secret) {
     return false;
   }
 
-  return isEqual(signature || "", signSession(expiresAt, secret));
+  return isEqual(signature || "", await signSession(expiresAt, secret));
 }
 
 function formatDate(value) {
@@ -471,7 +494,7 @@ module.exports = async (req, res) => {
   }
 
   if (req.method === "GET") {
-    if (!hasValidSession(req, sessionSecret)) {
+    if (!(await hasValidSession(req, sessionSecret))) {
       res.status(200).send(await renderPage({ authenticated: false }));
       return;
     }
@@ -509,7 +532,7 @@ module.exports = async (req, res) => {
         ? req.body.password
         : "";
 
-    if (!isEqual(submittedPassword, password)) {
+    if (!(await isEqual(submittedPassword, password))) {
       res.status(401).send(
         await renderPage({
           authenticated: false,
@@ -520,7 +543,7 @@ module.exports = async (req, res) => {
     }
 
     const expiresAt = Math.floor(Date.now() / 1000) + SESSION_DURATION_SECONDS;
-    const signature = signSession(expiresAt, sessionSecret);
+    const signature = await signSession(expiresAt, sessionSecret);
 
     res.setHeader(
       "Set-Cookie",
