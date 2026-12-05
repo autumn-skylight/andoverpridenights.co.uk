@@ -387,7 +387,7 @@ async function renderPage({
   <title>Dates | Andover's Pride Nights</title>
   <link rel="stylesheet" href="/src/css/styles.css">
 <link rel="stylesheet" href="/src/css/dates.css">
-  <link rel="icon" href="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-new-logo-v2.ico" type="image/png">
+  <link rel="icon" href="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-final-logo.ico" type="image/png">
  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
