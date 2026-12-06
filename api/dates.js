@@ -387,7 +387,7 @@ async function renderPage({
   <title>Dates | Andover's Pride Nights</title>
   <link rel="stylesheet" href="/src/css/styles.css">
 <link rel="stylesheet" href="/src/css/dates.css">
-  <link rel="icon" href="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-final-logo.ico" type="image/png">
+  <link rel="icon" href="https://cdn.andoverpridenights.co.uk/images/logos/andover-pride-nights-final-logo.ico" type="image/png">
  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -401,7 +401,7 @@ async function renderPage({
 <body class="date-page">
   <header class="date-header site-header">
     <a class="wordmark" href="/" aria-label="Andover's Pride Nights home">
-      <img class="wordmark-logo" src="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo-trans-v2.png" alt="Andover's Pride Nights">
+      <img class="wordmark-logo" src="https://cdn.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo-trans-v2.png" alt="Andover's Pride Nights">
     </a>
  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
       <span class="nav-toggle-label">Menu</span>
@@ -443,7 +443,7 @@ async function renderPage({
   </main>
 <footer class="site-footer date-footer">
     <a class="footer-brand" href="../index.html"><img class="footer-logo"
-        src="https://assets.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo-trans-v2.png"
+        src="https://cdn.andoverpridenights.co.uk/images/logos/andover-pride-nights-logo-trans-v2.png"
         alt="Andover's Pride Nights"></a>
     <p>A welcoming, inclusive space to connect in Andover.</p>
     <nav class="footer-links" aria-label="Legal">
